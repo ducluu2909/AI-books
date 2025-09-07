@@ -1,0 +1,1010 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Data science easy as pie-ton</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=720ed60b" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css?v=6644e6bb" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="_static/documentation_options.js?v=60c0e2ec"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'intro';</script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="#">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/kim-jung-gi-us-60.jpg" class="logo__image only-light" alt="None - Home"/>
+    <script>document.write(`<img src="_static/kim-jung-gi-us-60.jpg" class="logo__image only-dark" alt="None - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1 current active">
+                <a class="reference internal" href="#">
+                    Random forest in python
+                </a>
+            </li>
+        </ul>
+        <ul class="nav bd-sidenav">
+
+
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2Fintro.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Random forest in python</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toctree-l1 toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#document-RandomForest_scratch">Cây phân loại</a></li>
+<li class="toctree-l1 toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="intro.html#random-forest">Random Forest</a></li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="random-forest-in-python">
+<h1>Random forest in python<a class="headerlink" href="#random-forest-in-python" title="Link to this heading">#</a></h1>
+<p>Chương sau đây sẽ đề cập về decision Tree và random forest xây dựng từ ngôn ngữ python . Vì mục đích học tập, chương sau sẽ chỉ sử dụng các hàm cơ bạn mà không sử dụng các thư viện định nghĩa sẵn như Pytorch hay TensorFlow</p>
+<p>Tham khảo: Sách “Data Science from Scratch” - Joel Grus</p>
+<p>Artwork from : master Kim Jung GI</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>
+</pre></div>
+</div>
+<div class="toctree-wrapper compound">
+<span id="document-RandomForest_scratch"></span><section id="cay-phan-loai">
+<h2>Cây phân loại<a class="headerlink" href="#cay-phan-loai" title="Link to this heading">#</a></h2>
+<p>Các kiến thức lý thuyết về cây phân loại sẽ không được nhắc lại chi tiết , mục đích của chương sau là cung cấp kiến thức một cách tự nhiên , liên hệ từ lập trình
+<a class="reference external" href="https://www.youtube.com/watch?v=_L39rN6gz7Y">https://www.youtube.com/watch?v=_L39rN6gz7Y</a></p>
+<p>Trước khi đi tiếp , với vốn kiến thức đã có hãy trả lời một số câu hỏi sau:</p>
+<ul class="simple">
+<li><p>Cây phân loại là gì ? Dùng cho mục đích nào</p></li>
+<li><p>Làm sao để quyết định phân nhánh tại vị trí nào</p></li>
+<li><p>Khi nào quá trình phân loại có thể được dừng lại</p></li>
+</ul>
+<p>Tôi khuyên các bạn nên dừng lại ngẫm nghĩ , trả lời thỏa đáng các câu hỏi ở trên trước khi đi tiếp.</p>
+<p>!! Chúc mừng bạn đã được thuê vào công ty của chúng tôi. Do mục đích bảo mật và tinh chỉnh. Công việc bạn được giao trong hôm nay là xây dựng một thư viện trên python hỗ trợ cho phân tích dữ liệu, machine learning với cây phân loại.</p>
+<p>Bạn lên mạng đọc lại một vài tài liệu liên quan. Sau 1 giờ đồng hồ bạn kết luận:</p>
+<p>Những vấn đề mà cây phân loại cần phải giải quyết có thể đơn giản hóa xuống như sau:</p>
+<ul class="simple">
+<li><p>Xem xét phân nhánh tốt nhất.</p></li>
+<li><p>Lưu trữ và cập nhật thông tin các nhánh.</p></li>
+<li><p>Dự đoán</p></li>
+</ul>
+<p>Là một người yêu thích toán và lý thuyết , bạn nhảy ngay vào vấn đề đầu tiên .</p>
+<p>Trong cây phân loại để đánh giá sự phân nhánh có tốt hay không. Ta có thể xem xét đến câu hỏi :</p>
+<ul class="simple">
+<li><p>Phân nhánh như này cho ta thêm bao nhiêu thông tin.</p></li>
+</ul>
+<p>Sử dụng Entropy hay “sự bất ổn “ gắn với tệp dữ liệu .</p>
+<p>Cho tệp dữ liệu có C1,C2… Cn lớp, nếu tất cả dữ liệu thuộc 1 lớp , ta có thể nói: “sự bất ổn là không có trong tập dữ liệu” hay “ tập dữ liệu ổn định nhất”, nếu ta dự đoán 1 phần tử thuộc dữ liệu đang ở lớp nào , ta sẽ có tỉ lệ đoán trúng là tối đa.</p>
+<p>Nếu các dữ liệu dàn đều ra các lớp , ta nói” tệp dữ liệu bất ổn nhất” . Với việc dàn đều như vậy xác xuất để ta đoán trúng phần tử đang nằm trong lớp nào lúc này là thấp nhất.</p>
+<p>Lấy ví dụ bạn có 4 đôi tất và 4 ngăn tủ, nếu cả 4 đôi đều ở trong 1 ngăn tủ , có thể nói là dữ liệu ổn định nhất . Ngược lại nếu mỗi ngăn tủ có 1 đôi , bạn sẽ có 25% đoán trúng ngăn tủ này đang có đôi tất nào.</p>
+<p>Công thức entropy có thể viết như sau :</p>
+<div class="math notranslate nohighlight">
+\[H(S) = −p1 log2 p1−...− pn log2 pn\]</div>
+<p>Mỗi cụm −pi log2 pi là một số không âm và tiệm cận 0 khi pi tiệm cận 0 hoặc 1</p>
+<p><img alt="image.png" src="_images/image.png" /></p>
+<p>Từ biểu đồ ta thấy entropy sẽ nhỏ khi mỗi pi gần với 0 hoặc 1 ( khi hầu hết các dữ liệu ở trong cùng một lớp)
+và sẽ lớn hơn khi các pi không tiệm cận 0 (khi dữ liệu dàn đều ra các lớp)</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#Cho tệp dữ liệu như sau </span>
+<span class="n">data</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="p">([</span><span class="mi">3</span><span class="p">,</span> <span class="s1">&#39;A&#39;</span><span class="p">],</span> <span class="s1">&#39;Yes&#39;</span><span class="p">),</span>
+    <span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="s1">&#39;B&#39;</span><span class="p">],</span> <span class="s1">&#39;No&#39;</span><span class="p">),</span>
+    <span class="p">([</span><span class="mi">2</span><span class="p">,</span> <span class="s1">&#39;A&#39;</span><span class="p">],</span> <span class="s1">&#39;Yes&#39;</span><span class="p">),</span>
+    <span class="p">([</span><span class="mi">4</span><span class="p">,</span> <span class="s1">&#39;B&#39;</span><span class="p">],</span> <span class="s1">&#39;No&#39;</span><span class="p">),</span>
+    <span class="p">([</span><span class="mi">3</span><span class="p">,</span> <span class="s1">&#39;A&#39;</span><span class="p">],</span> <span class="s1">&#39;Yes&#39;</span><span class="p">),</span>
+    <span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="s1">&#39;B&#39;</span><span class="p">],</span> <span class="s1">&#39;No&#39;</span><span class="p">),</span>
+<span class="p">]</span>
+<span class="c1">#Hãy tính entropy của tập dữ liệu trên sử dụng hàm trong python.</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Đầu tiên hãy tính xác xuất pi của các lớp</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">collections</span><span class="w"> </span><span class="kn">import</span> <span class="n">Counter</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">List</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">class_probabilities</span><span class="p">(</span><span class="n">labels</span><span class="p">:</span> <span class="n">List</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">List</span><span class="p">[</span><span class="nb">float</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot; Trả về một danh sách các xác suất của các lớp. &quot;&quot;&quot;</span>
+    <span class="n">total_count</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">labels</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">[</span><span class="n">count</span> <span class="o">/</span> <span class="n">total_count</span> <span class="k">for</span> <span class="n">count</span> <span class="ow">in</span> <span class="n">Counter</span><span class="p">(</span><span class="n">labels</span><span class="p">)</span><span class="o">.</span><span class="n">values</span><span class="p">()]</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Không khó để tính entropy với cách này</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">entropy</span><span class="p">(</span><span class="n">class_probabilities</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="nb">float</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+
+<span class="w">    </span><span class="sd">&quot;&quot;&quot; Cho một danh sách các xác suất của các lớp, trả về entropy của phân phối lớp đó. &quot;&quot;&quot;</span>
+    <span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+    <span class="k">return</span> <span class="o">-</span><span class="nb">sum</span><span class="p">(</span><span class="n">p</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">log2</span><span class="p">(</span><span class="n">p</span><span class="p">)</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">class_probabilities</span> <span class="k">if</span> <span class="n">p</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">data_entropy</span><span class="p">(</span><span class="n">labeled_data</span><span class="p">:</span> <span class="n">List</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot; Trả về entropy của các nhãn trong tập dữ liệu. &quot;&quot;&quot;</span>
+    <span class="n">labels</span> <span class="o">=</span> <span class="p">[</span><span class="n">label</span> <span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">label</span> <span class="ow">in</span> <span class="n">labeled_data</span><span class="p">]</span>
+    <span class="n">probabilities</span> <span class="o">=</span> <span class="n">class_probabilities</span><span class="p">(</span><span class="n">labels</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">entropy</span><span class="p">(</span><span class="n">probabilities</span><span class="p">),</span> <span class="n">labels</span><span class="p">,</span> <span class="n">probabilities</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data_entropy</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(1.0, [&#39;Yes&#39;, &#39;No&#39;, &#39;Yes&#39;, &#39;No&#39;, &#39;Yes&#39;, &#39;No&#39;], [0.5, 0.5])
+</pre></div>
+</div>
+</div>
+</div>
+<p>Entropy là cao nhất ứng với labels dàn đều(số “no” = “yes)</p>
+<p>Bạn đã xong bước đơn giản ,tính entropy cho tập giữ liệu trên. bây giờ , mỗi một tầng của cây phân loại đòi hỏi phân nhánh các  dữ liệu ở node đó thành một hoặc nhiều hơn một(mong muốn) nhóm con.</p>
+<p>Tiếp đến bạn cần phải tạo cây phân loại, sẽ đơn giản hơn nếu sử dụng OOP . Ở đây bạn xác định đối tượng mình cần xây là class Cây phân loại</p>
+<p>Hãy bắt đầu xây dựng cây phân loại</p>
+<p>Một cây phân loại có 2 loại node đó là node phân loại và node lá.</p>
+<p>Node phân loại(decision node): Được miêu tả bằng -</p>
+<ul class="simple">
+<li><p>feature_index (index đặc trưng)</p></li>
+<li><p>threshold (điều kiện),</p></li>
+<li><p>Các node con của nó ( ở đây ta sẽ phân 2 nhánh nên 1 decision node sẽ có 2 node con, left và right)</p></li>
+<li><p>Info gain : số thông tin tăng khi thực hiện phân nhánh theo node đó</p></li>
+</ul>
+<p>Node lá: node này chỉ cần thông số value(giá trị ) để mô tả</p>
+<p>Hãy định nghĩa đơn giản class Node theo quan sát trên</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Node</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">feature_index</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span><span class="n">threshold</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span><span class="n">left</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span><span class="n">right</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span><span class="n">info_gain</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span><span class="n">value</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+        
+        <span class="c1">#thuộc tính cho node phân loại</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">feature_index</span> <span class="o">=</span> <span class="n">feature_index</span>  <span class="c1"># Chỉ số của đặc trưng để phân nhánh</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">threshold</span> <span class="o">=</span> <span class="n">threshold</span>            <span class="c1"># Giá trị của đặc trưng để phân nhánh</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">left</span> <span class="o">=</span> <span class="n">left</span>                      <span class="c1"># Nhánh con bên trái</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">right</span> <span class="o">=</span> <span class="n">right</span>                    <span class="c1"># Nhánh con bên phải</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">info_gain</span> <span class="o">=</span> <span class="n">info_gain</span>            <span class="c1"># Thông tin thu được từ việc phân nhánh</span>
+        <span class="c1">#Thuộc tính cho node lá</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="n">value</span>                    <span class="c1"># Giá trị nếu là lá (leaf)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Tiếp đến ta sẽ xây dựng class cây , trong đó sẽ chứa:</p>
+<p>Thuộc tính :</p>
+<ul class="simple">
+<li><p>Chiều cao của cây(tối đa) #điều kiện dừng</p></li>
+<li><p>Số mẫu khi chia           #điều kiện dừng</p></li>
+<li><p>Rễ (root)</p></li>
+</ul>
+<p>Method:
+Các method gần tương tự như phần tính toán ở trên:</p>
+<ul class="simple">
+<li><p>Tính entropy</p></li>
+<li><p>TÍnh info gain</p></li>
+</ul>
+<p>Ngoài ra còn thêm các method khác như:</p>
+<ul class="simple">
+<li><p>method xây dựng cây: Sử dụng hàm đệ quy để xây dựng cây</p></li>
+<li><p>Tính giá trị phân loại tốt nhất</p></li>
+</ul>
+<p>Class cây được xây dựng như bên dưới . Trông khá phức tạp phải không , đừng lo nó sẽ đỡ phức tạp hơn khi bạn đọc phần sau.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">DecisionTreeClassifier</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">min_samples_split</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">max_depth</span><span class="o">=</span><span class="mi">2</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">root</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">min_samples_split</span> <span class="o">=</span> <span class="n">min_samples_split</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">max_depth</span> <span class="o">=</span> <span class="n">max_depth</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">build_tree</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">dataset</span><span class="p">,</span> <span class="n">curr_depth</span><span class="o">=</span><span class="mi">0</span><span class="p">):</span>
+        <span class="n">X</span><span class="p">,</span> <span class="n">Y</span> <span class="o">=</span> <span class="p">[</span><span class="n">row</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset</span><span class="p">],</span> <span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset</span><span class="p">]</span>
+        <span class="n">num_samples</span><span class="p">,</span> <span class="n">num_features</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">Y</span><span class="p">),</span> <span class="nb">len</span><span class="p">(</span><span class="n">X</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+
+        <span class="c1"># Kiểm tra điều kiện dừng</span>
+        <span class="k">if</span> <span class="n">num_samples</span> <span class="o">&gt;=</span> <span class="bp">self</span><span class="o">.</span><span class="n">min_samples_split</span> <span class="ow">and</span> <span class="n">curr_depth</span> <span class="o">&lt;=</span> <span class="bp">self</span><span class="o">.</span><span class="n">max_depth</span><span class="p">:</span>
+            <span class="n">best_split</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">get_best_split</span><span class="p">(</span><span class="n">dataset</span><span class="p">,</span> <span class="n">num_features</span><span class="p">)</span>
+            <span class="k">if</span> <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;info_gain&quot;</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+                <span class="n">left_subtree</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">build_tree</span><span class="p">(</span><span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;dataset_left&quot;</span><span class="p">],</span> <span class="n">curr_depth</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+                <span class="n">right_subtree</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">build_tree</span><span class="p">(</span><span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;dataset_right&quot;</span><span class="p">],</span> <span class="n">curr_depth</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+                <span class="k">return</span> <span class="n">Node</span><span class="p">(</span><span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;feature_index&quot;</span><span class="p">],</span> <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;threshold&quot;</span><span class="p">],</span>
+                            <span class="n">left_subtree</span><span class="p">,</span> <span class="n">right_subtree</span><span class="p">,</span> <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;info_gain&quot;</span><span class="p">])</span>
+
+        <span class="n">leaf_value</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">calculate_leaf_value</span><span class="p">(</span><span class="n">Y</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">Node</span><span class="p">(</span><span class="n">value</span><span class="o">=</span><span class="n">leaf_value</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">get_best_split</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">dataset</span><span class="p">,</span> <span class="n">num_features</span><span class="p">):</span>
+        <span class="n">best_split</span> <span class="o">=</span> <span class="p">{}</span>
+        <span class="n">max_info_gain</span> <span class="o">=</span> <span class="o">-</span><span class="nb">float</span><span class="p">(</span><span class="s2">&quot;inf&quot;</span><span class="p">)</span>
+
+        <span class="k">for</span> <span class="n">feature_index</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">num_features</span><span class="p">):</span>
+            <span class="n">feature_values</span> <span class="o">=</span> <span class="nb">set</span><span class="p">([</span><span class="n">row</span><span class="p">[</span><span class="n">feature_index</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset</span><span class="p">])</span>
+            <span class="k">for</span> <span class="n">threshold</span> <span class="ow">in</span> <span class="n">feature_values</span><span class="p">:</span>
+                <span class="n">dataset_left</span><span class="p">,</span> <span class="n">dataset_right</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="n">dataset</span><span class="p">,</span> <span class="n">feature_index</span><span class="p">,</span> <span class="n">threshold</span><span class="p">)</span>
+                <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">dataset_left</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">and</span> <span class="nb">len</span><span class="p">(</span><span class="n">dataset_right</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+                    <span class="n">y</span><span class="p">,</span> <span class="n">left_y</span><span class="p">,</span> <span class="n">right_y</span> <span class="o">=</span> <span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset</span><span class="p">],</span> <span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset_left</span><span class="p">],</span> <span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset_right</span><span class="p">]</span>
+                    <span class="n">curr_info_gain</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">information_gain</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">left_y</span><span class="p">,</span> <span class="n">right_y</span><span class="p">)</span>
+                    <span class="k">if</span> <span class="n">curr_info_gain</span> <span class="o">&gt;</span> <span class="n">max_info_gain</span><span class="p">:</span>
+                        <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;feature_index&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">feature_index</span>
+                        <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;threshold&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">threshold</span>
+                        <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;dataset_left&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">dataset_left</span>
+                        <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;dataset_right&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">dataset_right</span>
+                        <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;info_gain&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">curr_info_gain</span>
+                        <span class="n">max_info_gain</span> <span class="o">=</span> <span class="n">curr_info_gain</span>
+
+        <span class="k">return</span> <span class="n">best_split</span>
+    <span class="c1"># chia tập dữ liệu thành 2 phần dựa trên feature_index và threshold</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">split</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">dataset</span><span class="p">,</span> <span class="n">feature_index</span><span class="p">,</span> <span class="n">threshold</span><span class="p">):</span>
+        <span class="n">dataset_left</span> <span class="o">=</span> <span class="p">[</span><span class="n">row</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset</span> <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="n">feature_index</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">threshold</span><span class="p">]</span>
+        <span class="n">dataset_right</span> <span class="o">=</span> <span class="p">[</span><span class="n">row</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset</span> <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="n">feature_index</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">threshold</span><span class="p">]</span>
+        <span class="k">return</span> <span class="n">dataset_left</span><span class="p">,</span> <span class="n">dataset_right</span>
+    <span class="c1">#tinh information gain</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">infomation_gain</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">parent</span><span class="p">,</span> <span class="n">left_child</span><span class="p">,</span> <span class="n">right_child</span><span class="p">):</span>
+        <span class="n">weight_left</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">left_child</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">parent</span><span class="p">)</span>
+        <span class="n">weight_right</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">right_child</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">parent</span><span class="p">)</span>
+        <span class="n">gain</span> <span class="o">=</span> <span class="n">data_entropy</span><span class="p">(</span><span class="n">parent</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span> <span class="o">-</span> <span class="p">(</span><span class="n">weight_left</span> <span class="o">*</span> <span class="n">data_entropy</span><span class="p">(</span><span class="n">left_child</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="n">weight_right</span> <span class="o">*</span> <span class="n">data_entropy</span><span class="p">(</span><span class="n">right_child</span><span class="p">)[</span><span class="mi">0</span><span class="p">])</span>
+        <span class="k">return</span> <span class="n">gain</span>
+    <span class="c1"># tinh entropy</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">entropy</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">class_probabilities</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="nb">float</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+
+<span class="w">        </span><span class="sd">&quot;&quot;&quot; Cho một danh sách các xác suất của các lớp, trả về entropy của phân phối lớp đó. &quot;&quot;&quot;</span>
+        <span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+        <span class="k">return</span> <span class="o">-</span><span class="nb">sum</span><span class="p">(</span><span class="n">p</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">log2</span><span class="p">(</span><span class="n">p</span><span class="p">)</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">class_probabilities</span> <span class="k">if</span> <span class="n">p</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span>
+    <span class="c1"># tinh gini index</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">gini_index</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">class_probabilities</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="nb">float</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot; Cho một danh sách các xác suất của các lớp, trả về gini index của phân phối lớp đó. &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="mi">1</span> <span class="o">-</span> <span class="nb">sum</span><span class="p">(</span><span class="n">p</span> <span class="o">**</span> <span class="mi">2</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">class_probabilities</span><span class="p">)</span>
+    <span class="c1"># in cây quyết định</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">print_tree</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">tree</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">depth</span><span class="o">=</span><span class="mi">0</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">tree</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="n">tree</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">root</span>
+
+        <span class="c1"># Nếu là node lá, in giá trị của lá</span>
+        <span class="k">if</span> <span class="n">tree</span><span class="o">.</span><span class="n">value</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="s1">&#39; &#39;</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">depth</span><span class="o">*</span><span class="mi">4</span><span class="si">}</span><span class="s2">Leaf: </span><span class="si">{</span><span class="n">tree</span><span class="o">.</span><span class="n">value</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="c1"># In thông tin của node phân nhánh</span>
+            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="s1">&#39; &#39;</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">depth</span><span class="o">*</span><span class="mi">4</span><span class="si">}</span><span class="s2">X</span><span class="si">{</span><span class="n">tree</span><span class="o">.</span><span class="n">feature_index</span><span class="si">}</span><span class="s2"> &lt;= </span><span class="si">{</span><span class="n">tree</span><span class="o">.</span><span class="n">threshold</span><span class="si">}</span><span class="s2"> (Info Gain: </span><span class="si">{</span><span class="n">tree</span><span class="o">.</span><span class="n">info_gain</span><span class="si">}</span><span class="s2">)&quot;</span><span class="p">)</span>
+            <span class="c1"># In nhánh con bên trái</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">print_tree</span><span class="p">(</span><span class="n">tree</span><span class="o">.</span><span class="n">left</span><span class="p">,</span> <span class="n">depth</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+            <span class="c1"># In nhánh con bên phải</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">print_tree</span><span class="p">(</span><span class="n">tree</span><span class="o">.</span><span class="n">right</span><span class="p">,</span> <span class="n">depth</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+    <span class="c1">#Ham de thuc hien huan luyen mo hinh</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">fit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">X</span><span class="p">,</span> <span class="n">Y</span><span class="p">):</span>
+        <span class="n">dataset</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">concatenate</span><span class="p">((</span><span class="n">X</span><span class="p">,</span> <span class="n">Y</span><span class="p">),</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">root</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">build_tree</span><span class="p">(</span><span class="n">dataset</span><span class="p">)</span>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">predict</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">X</span><span class="p">):</span>
+        <span class="n">predictions</span> <span class="o">=</span> <span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">make_prediction</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">)</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">X</span><span class="p">]</span>
+        <span class="k">return</span> <span class="n">predictions</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Giải thích chi tiết hơn về class</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">min_samples_split</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">max_depth</span><span class="o">=</span><span class="mi">2</span><span class="p">):</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">root</span> <span class="o">=</span> <span class="kc">None</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">min_samples_split</span> <span class="o">=</span> <span class="n">min_samples_split</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">max_depth</span> <span class="o">=</span> <span class="n">max_depth</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>method init là method chứa các thuộc tính của class Tree.
+Ở đây có 3 thuộc tính :</p>
+<ul class="simple">
+<li><p>Root(rễ)
+Điều kiện để dừng xây dựng cây do 2 thuộc tính còn lại:</p></li>
+<li><p>min_samples_split ()</p></li>
+<li><p>max_depth</p></li>
+</ul>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">build_tree</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">dataset</span><span class="p">,</span> <span class="n">curr_depth</span><span class="o">=</span><span class="mi">0</span><span class="p">):</span>
+    <span class="c1">#phân feature và label thành 2 biến riêng biệt</span>
+    <span class="n">X</span><span class="p">,</span> <span class="n">Y</span> <span class="o">=</span> <span class="p">[</span><span class="n">row</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset</span><span class="p">],</span> <span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset</span><span class="p">]</span>
+    <span class="n">num_samples</span><span class="p">,</span> <span class="n">num_features</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">Y</span><span class="p">),</span> <span class="nb">len</span><span class="p">(</span><span class="n">X</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+
+    <span class="c1"># Kiểm tra điều kiện dừng</span>
+    <span class="k">if</span> <span class="n">num_samples</span> <span class="o">&gt;=</span> <span class="bp">self</span><span class="o">.</span><span class="n">min_samples_split</span> <span class="ow">and</span> <span class="n">curr_depth</span> <span class="o">&lt;=</span> <span class="bp">self</span><span class="o">.</span><span class="n">max_depth</span><span class="p">:</span>
+        <span class="c1"># tìm best split </span>
+        <span class="n">best_split</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">get_best_split</span><span class="p">(</span><span class="n">dataset</span><span class="p">,</span> <span class="n">num_features</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;info_gain&quot;</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">left_subtree</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">build_tree</span><span class="p">(</span><span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;dataset_left&quot;</span><span class="p">],</span> <span class="n">curr_depth</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+            <span class="n">right_subtree</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">build_tree</span><span class="p">(</span><span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;dataset_right&quot;</span><span class="p">],</span> <span class="n">curr_depth</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+            <span class="k">return</span> <span class="n">Node</span><span class="p">(</span><span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;feature_index&quot;</span><span class="p">],</span> <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;threshold&quot;</span><span class="p">],</span>
+                        <span class="n">left_subtree</span><span class="p">,</span> <span class="n">right_subtree</span><span class="p">,</span> <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;info_gain&quot;</span><span class="p">])</span>
+
+    <span class="n">leaf_value</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">calculate_leaf_value</span><span class="p">(</span><span class="n">Y</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">Node</span><span class="p">(</span><span class="n">value</span><span class="o">=</span><span class="n">leaf_value</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Method thứ hai (build_tree) là method quan trọng nhất để xây dựng cây</p>
+<p>Method này sẽ : trả về thồng tin của Node(att) . Với decision Node trả về 5 attribute và nếu là leaf Node thì trả về 1 attribute</p>
+<p>Ở đây sử dụng hàm đệ quy( tìm hiểu thêm).
+Đầu tiên kiểm tra điều kiện dừng.</p>
+<p>Sau đó ta kiểm tra xem nếu info_gain = 0 hay không do nếu info gain = 0 thì chỉ có 1 class ở lần phân nhánh này (vô lý).</p>
+<p>Tiếp đến dùng hàm đệ quy bên trái , hoặc bên phải , thêm 1 vào depth .</p>
+<p>Trả về Node (Desicion Node) cùng các thuộc tính.</p>
+<p>Tiếp đến tính giá trị của leaf Node và trả về.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">get_best_split</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">dataset</span><span class="p">,</span> <span class="n">num_features</span><span class="p">):</span>
+    <span class="c1"># Khởi tạo biến lưu trữ thông tin split tốt nhất</span>
+    <span class="n">best_split</span> <span class="o">=</span> <span class="p">{}</span>
+    <span class="n">max_info_gain</span> <span class="o">=</span> <span class="o">-</span><span class="nb">float</span><span class="p">(</span><span class="s2">&quot;inf&quot;</span><span class="p">)</span>
+    <span class="c1"># Tính toán thông tin thu được cho mỗi đặc trưng</span>
+    <span class="k">for</span> <span class="n">feature_index</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">num_features</span><span class="p">):</span>
+        <span class="n">feature_values</span> <span class="o">=</span> <span class="n">dataset</span><span class="p">[:,</span> <span class="n">feature_index</span><span class="p">]</span>
+        <span class="n">possible_thresholds</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">unique</span><span class="p">(</span><span class="n">feature_values</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">threshold</span> <span class="ow">in</span> <span class="n">feature_values</span><span class="p">:</span>
+            <span class="n">dataset_left</span><span class="p">,</span> <span class="n">dataset_right</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="n">dataset</span><span class="p">,</span> <span class="n">feature_index</span><span class="p">,</span> <span class="n">threshold</span><span class="p">)</span>
+            <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">dataset_left</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">and</span> <span class="nb">len</span><span class="p">(</span><span class="n">dataset_right</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+                <span class="n">y</span><span class="p">,</span> <span class="n">left_y</span><span class="p">,</span> <span class="n">right_y</span> <span class="o">=</span> <span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset</span><span class="p">],</span> <span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset_left</span><span class="p">],</span> <span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset_right</span><span class="p">]</span>
+                <span class="n">curr_info_gain</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">information_gain</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">left_y</span><span class="p">,</span> <span class="n">right_y</span><span class="p">)</span>
+                <span class="k">if</span> <span class="n">curr_info_gain</span> <span class="o">&gt;</span> <span class="n">max_info_gain</span><span class="p">:</span>
+                    <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;feature_index&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">feature_index</span>
+                    <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;threshold&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">threshold</span>
+                    <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;dataset_left&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">dataset_left</span>
+                    <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;dataset_right&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">dataset_right</span>
+                    <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;info_gain&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">curr_info_gain</span>
+                    <span class="n">max_info_gain</span> <span class="o">=</span> <span class="n">curr_info_gain</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Method thứ ba get_best_split có tác dụng tính info gain của các trường hợp phân nhánh khác nhau và chọn giá trị tốt nhất .</p>
+<p>Với vòng lặp for đầu tiên , ta loop qua các feature và tạo các values (ở đây là các danh sách của giá trị thuộc feature đó). Ta bỏ đi các giá trị lặp bằng hàm np.unique()</p>
+<p>Vòng lặp tiếp theo lặp qua các values ở trên, chia chúng thành 2 phần với method split(left and right dựa trên threshold)</p>
+<p>Tiếp đến sau phân nhánh ta kiểm tra xem tệp con có rỗng không. Nếu không , ta có thể trích xuất giá trị từ dataset</p>
+<p>Tiếp đến ta tính toán infomation_gain. Nếu giá trị tính được lớn hơn giá trị lớn nhất(hiện tại ) , cập nhật thông số cho best_split.</p>
+<p>Cuối cùng sau tất cả các loop ta trả về kết quả của best split</p>
+</section>
+<section class="tex2jax_ignore mathjax_ignore" id="random-forest">
+<h2>Random Forest<a class="headerlink" href="#random-forest" title="Link to this heading">#</a></h2>
+<p>Với việc cây phân loại có khả năng hoạt động tốt như vậy với các tập dữ liệu. Việc overfitting là không thể tránh.</p>
+<p>Một cách để chống lại overfitting là sử dụng random forests, trong đó ta xây dựng nhiều cây phân loại và lấy kết quả theo số đông .</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Lấy thông tin từ các cây và biểu quyết đa số</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">forest_classify</span><span class="p">(</span><span class="n">trees</span><span class="p">,</span> <span class="nb">input</span><span class="p">):</span>
+    <span class="n">votes</span><span class="o">=</span> <span class="p">[</span><span class="n">classify</span><span class="p">(</span><span class="n">tree</span><span class="p">,</span><span class="nb">input</span><span class="p">)</span> <span class="k">for</span> <span class="n">tree</span> <span class="ow">in</span> <span class="n">trees</span><span class="p">]</span>
+    <span class="n">votes_count</span><span class="o">=</span><span class="n">Counter</span><span class="p">(</span><span class="n">votes</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">votes_count</span><span class="o">.</span><span class="n">most_common</span><span class="p">(</span><span class="mi">1</span><span class="p">)[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">classify</span><span class="p">(</span><span class="n">tree</span><span class="p">,</span> <span class="nb">input</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">tree</span><span class="o">.</span><span class="n">value</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">tree</span><span class="o">.</span><span class="n">value</span>
+    <span class="n">feature_value</span> <span class="o">=</span> <span class="nb">input</span><span class="p">[</span><span class="n">tree</span><span class="o">.</span><span class="n">feature_index</span><span class="p">]</span>
+    <span class="k">if</span> <span class="n">feature_value</span> <span class="o">&lt;=</span> <span class="n">tree</span><span class="o">.</span><span class="n">threshold</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">classify</span><span class="p">(</span><span class="n">tree</span><span class="o">.</span><span class="n">left</span><span class="p">,</span> <span class="nb">input</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">classify</span><span class="p">(</span><span class="n">tree</span><span class="o">.</span><span class="n">right</span><span class="p">,</span> <span class="nb">input</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Đoạn code trên là ý tưởng chính của việc biểu quyết, nhưng bây giờ làm sao để ta có thể có các random trees.</p>
+<p>Cách đơn giản để tạp các cây khác nhau là biến tập dữ liệu để huấn luyện thành các tập khác nhau. Ở đây ta sử dụng bootstrapping.</p>
+<p>Một lợi thế nữa là với bootstraping cả tập dữ liệu sẽ không được dùng để huấn luận cây -&gt; cho ta tệp test.</p>
+<p>Một lớp ngẫu nhiên nữa cho random forest nằm ở việc chúng ta chọn best_attribute để chia. Với decision tree ta nhìn vào tất cả các thuộc tính , chọn thuộc tính cho nhiều thông tin nhất để chia (greedy). Với random forest ta sẽ chọn ngẫu nhiên các subset atribute ở mỗi lần phân nhánh và từ đó chon thuộc tính tốt nhât.</p>
+<p>Để trực quan hơn giả dụ tệp dữ liệu có 5 thuộc tính A, B, C, D, E</p>
+<ul class="simple">
+<li><p>Decision tree tìm thuộc tính tốt nhất trong 5 thuộc tính.</p></li>
+<li><p>Random forest chọn ngẫu nhiên 1 subset gồm n phần tử. Giả dụ nếu ta quy định là 3 ,thuật toán chọn ngẫu nhiên 3 phần tử được [A, D,E] , sau đó tìm thuộc tính tốt nhấy trong đó. Quy trình này được lặp lại với mỗi lần phân nhánh.</p></li>
+</ul>
+<p>Bắt tay vào xây dựng thư viện , bạn không muốn phải định nghĩa lại các class. Bạn nhận thấy có sự tương đồng lớn giữa decision tree và random forest. Có thể thấy các điểm khác nhau giữa cây phân loại và random forest như sau:</p>
+<ul class="simple">
+<li><p>Bootstrapping dataset : các dataset đầu vào trước tiên được bootstrap để sinh ra nhiều tệp train khác nhau cho các cây phân loại</p></li>
+<li><p>Random subset: Ở mỗi lần phân nhánh , có giới han các feature được chon(ngẫu nhiên), chon feature có info gain tốt nhất ở trong subset ngẫu nhiên đó.</p></li>
+<li><p>Majoritity vote: sau khi có kết quả huấn luyện , random forest đưa ra kết quả bằng việc bỏ phiếu</p></li>
+</ul>
+<p>Vấn đề đầu tiên bạn thấy có thể giải quyết tức thì đó là random subset.</p>
+<p>Trước tiên hãy tái sử dụng class DecisionTree ta đã tạo ở trên với 1 thay đổi nhỏ</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Đổi tên class để phân biệt với cây quyết định thông thường</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">DecisionTreeClassifier_rf</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">min_samples_split</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">max_depth</span><span class="o">=</span><span class="mi">2</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">root</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">min_samples_split</span> <span class="o">=</span> <span class="n">min_samples_split</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">max_depth</span> <span class="o">=</span> <span class="n">max_depth</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">build_tree</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">dataset</span><span class="p">,</span> <span class="n">curr_depth</span><span class="o">=</span><span class="mi">0</span><span class="p">):</span>
+        <span class="n">X</span><span class="p">,</span> <span class="n">Y</span> <span class="o">=</span> <span class="p">[</span><span class="n">row</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset</span><span class="p">],</span> <span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset</span><span class="p">]</span>
+        <span class="n">num_samples</span><span class="p">,</span> <span class="n">num_features</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">Y</span><span class="p">),</span> <span class="nb">len</span><span class="p">(</span><span class="n">X</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span>
+
+        <span class="c1"># Kiểm tra điều kiện dừng</span>
+        <span class="k">if</span> <span class="n">num_samples</span> <span class="o">&gt;=</span> <span class="bp">self</span><span class="o">.</span><span class="n">min_samples_split</span> <span class="ow">and</span> <span class="n">curr_depth</span> <span class="o">&lt;=</span> <span class="bp">self</span><span class="o">.</span><span class="n">max_depth</span><span class="p">:</span>
+            <span class="n">best_split</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">get_best_split</span><span class="p">(</span><span class="n">dataset</span><span class="p">,</span> <span class="n">num_features</span><span class="p">)</span>
+            <span class="k">if</span> <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;info_gain&quot;</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+                <span class="n">left_subtree</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">build_tree</span><span class="p">(</span><span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;dataset_left&quot;</span><span class="p">],</span> <span class="n">curr_depth</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+                <span class="n">right_subtree</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">build_tree</span><span class="p">(</span><span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;dataset_right&quot;</span><span class="p">],</span> <span class="n">curr_depth</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+                <span class="k">return</span> <span class="n">Node</span><span class="p">(</span><span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;feature_index&quot;</span><span class="p">],</span> <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;threshold&quot;</span><span class="p">],</span>
+                            <span class="n">left_subtree</span><span class="p">,</span> <span class="n">right_subtree</span><span class="p">,</span> <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;info_gain&quot;</span><span class="p">])</span>
+
+        <span class="n">leaf_value</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">calculate_leaf_value</span><span class="p">(</span><span class="n">Y</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">Node</span><span class="p">(</span><span class="n">value</span><span class="o">=</span><span class="n">leaf_value</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">get_best_split</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">dataset</span><span class="p">,</span> <span class="n">num_features</span><span class="p">):</span>
+        <span class="n">best_split</span> <span class="o">=</span> <span class="p">{}</span>
+        <span class="n">max_info_gain</span> <span class="o">=</span> <span class="o">-</span><span class="nb">float</span><span class="p">(</span><span class="s2">&quot;inf&quot;</span><span class="p">)</span>
+
+<span class="c1">#phần đã thêm</span>
+<span class="c1"># Lấy một tập con ngẫu nhiên các đặc trưng để xem xét khi tìm ngưỡng phân chia tốt nhất</span>
+        <span class="n">n_features_subset</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">num_features</span><span class="o">**</span><span class="mf">0.5</span><span class="p">)</span> <span class="c1"># Thường dùng sqrt(num_features)</span>
+        <span class="n">feature_subset_indices</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="n">num_features</span><span class="p">),</span> <span class="n">n_features_subset</span><span class="p">)</span>
+
+        <span class="k">for</span> <span class="n">feature_index</span> <span class="ow">in</span> <span class="n">feature_subset_indices</span><span class="p">:</span>
+            <span class="n">feature_values</span> <span class="o">=</span> <span class="nb">set</span><span class="p">([</span><span class="n">row</span><span class="p">[</span><span class="n">feature_index</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset</span><span class="p">])</span>\
+<span class="c1">#</span>
+            <span class="k">for</span> <span class="n">threshold</span> <span class="ow">in</span> <span class="n">feature_values</span><span class="p">:</span>
+                <span class="n">dataset_left</span><span class="p">,</span> <span class="n">dataset_right</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="n">dataset</span><span class="p">,</span> <span class="n">feature_index</span><span class="p">,</span> <span class="n">threshold</span><span class="p">)</span>
+                <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">dataset_left</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">and</span> <span class="nb">len</span><span class="p">(</span><span class="n">dataset_right</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+                    <span class="n">y</span><span class="p">,</span> <span class="n">left_y</span><span class="p">,</span> <span class="n">right_y</span> <span class="o">=</span> <span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset</span><span class="p">],</span> <span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset_left</span><span class="p">],</span> <span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset_right</span><span class="p">]</span>
+                    <span class="n">curr_info_gain</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">information_gain</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">left_y</span><span class="p">,</span> <span class="n">right_y</span><span class="p">)</span>
+                    <span class="k">if</span> <span class="n">curr_info_gain</span> <span class="o">&gt;</span> <span class="n">max_info_gain</span><span class="p">:</span>
+                        <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;feature_index&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">feature_index</span>
+                        <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;threshold&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">threshold</span>
+                        <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;dataset_left&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">dataset_left</span>
+                        <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;dataset_right&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">dataset_right</span>
+                        <span class="n">best_split</span><span class="p">[</span><span class="s2">&quot;info_gain&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">curr_info_gain</span>
+                        <span class="n">max_info_gain</span> <span class="o">=</span> <span class="n">curr_info_gain</span>
+
+        <span class="k">return</span> <span class="n">best_split</span>
+    <span class="c1"># chia tập dữ liệu thành 2 phần dựa trên feature_index và threshold</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">split</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">dataset</span><span class="p">,</span> <span class="n">feature_index</span><span class="p">,</span> <span class="n">threshold</span><span class="p">):</span>
+        <span class="n">dataset_left</span> <span class="o">=</span> <span class="p">[</span><span class="n">row</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset</span> <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="n">feature_index</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">threshold</span><span class="p">]</span>
+        <span class="n">dataset_right</span> <span class="o">=</span> <span class="p">[</span><span class="n">row</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset</span> <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="n">feature_index</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">threshold</span><span class="p">]</span>
+        <span class="k">return</span> <span class="n">dataset_left</span><span class="p">,</span> <span class="n">dataset_right</span>
+    <span class="c1">#tinh information gain</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">infomation_gain</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">parent</span><span class="p">,</span> <span class="n">left_child</span><span class="p">,</span> <span class="n">right_child</span><span class="p">):</span>
+        <span class="n">weight_left</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">left_child</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">parent</span><span class="p">)</span>
+        <span class="n">weight_right</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">right_child</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">parent</span><span class="p">)</span>
+        <span class="n">gain</span> <span class="o">=</span> <span class="n">data_entropy</span><span class="p">(</span><span class="n">parent</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span> <span class="o">-</span> <span class="p">(</span><span class="n">weight_left</span> <span class="o">*</span> <span class="n">data_entropy</span><span class="p">(</span><span class="n">left_child</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="n">weight_right</span> <span class="o">*</span> <span class="n">data_entropy</span><span class="p">(</span><span class="n">right_child</span><span class="p">)[</span><span class="mi">0</span><span class="p">])</span>
+        <span class="k">return</span> <span class="n">gain</span>
+    <span class="c1"># tinh entropy</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">entropy</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">class_probabilities</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="nb">float</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+
+<span class="w">        </span><span class="sd">&quot;&quot;&quot; Cho một danh sách các xác suất của các lớp, trả về entropy của phân phối lớp đó. &quot;&quot;&quot;</span>
+        <span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+        <span class="k">return</span> <span class="o">-</span><span class="nb">sum</span><span class="p">(</span><span class="n">p</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">log2</span><span class="p">(</span><span class="n">p</span><span class="p">)</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">class_probabilities</span> <span class="k">if</span> <span class="n">p</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span>
+    <span class="c1"># tinh gini index</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">gini_index</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">class_probabilities</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="nb">float</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot; Cho một danh sách các xác suất của các lớp, trả về gini index của phân phối lớp đó. &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="mi">1</span> <span class="o">-</span> <span class="nb">sum</span><span class="p">(</span><span class="n">p</span> <span class="o">**</span> <span class="mi">2</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">class_probabilities</span><span class="p">)</span>
+    <span class="c1"># in cây quyết định</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">print_tree</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">tree</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">depth</span><span class="o">=</span><span class="mi">0</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">tree</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="n">tree</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">root</span>
+
+        <span class="c1"># Nếu là node lá, in giá trị của lá</span>
+        <span class="k">if</span> <span class="n">tree</span><span class="o">.</span><span class="n">value</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="s1">&#39; &#39;</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">depth</span><span class="o">*</span><span class="mi">4</span><span class="si">}</span><span class="s2">Leaf: </span><span class="si">{</span><span class="n">tree</span><span class="o">.</span><span class="n">value</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="c1"># In thông tin của node phân nhánh</span>
+            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="s1">&#39; &#39;</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">depth</span><span class="o">*</span><span class="mi">4</span><span class="si">}</span><span class="s2">X</span><span class="si">{</span><span class="n">tree</span><span class="o">.</span><span class="n">feature_index</span><span class="si">}</span><span class="s2"> &lt;= </span><span class="si">{</span><span class="n">tree</span><span class="o">.</span><span class="n">threshold</span><span class="si">}</span><span class="s2"> (Info Gain: </span><span class="si">{</span><span class="n">tree</span><span class="o">.</span><span class="n">info_gain</span><span class="si">}</span><span class="s2">)&quot;</span><span class="p">)</span>
+            <span class="c1"># In nhánh con bên trái</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">print_tree</span><span class="p">(</span><span class="n">tree</span><span class="o">.</span><span class="n">left</span><span class="p">,</span> <span class="n">depth</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+            <span class="c1"># In nhánh con bên phải</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">print_tree</span><span class="p">(</span><span class="n">tree</span><span class="o">.</span><span class="n">right</span><span class="p">,</span> <span class="n">depth</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+    <span class="c1">#Ham de thuc hien huan luyen mo hinh</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">fit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">X</span><span class="p">,</span> <span class="n">Y</span><span class="p">):</span>
+        <span class="n">dataset</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">concatenate</span><span class="p">((</span><span class="n">X</span><span class="p">,</span> <span class="n">Y</span><span class="p">),</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">root</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">build_tree</span><span class="p">(</span><span class="n">dataset</span><span class="p">)</span>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">predict</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">X</span><span class="p">):</span>
+        <span class="n">predictions</span> <span class="o">=</span> <span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">make_prediction</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">)</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">X</span><span class="p">]</span>
+        <span class="k">return</span> <span class="n">predictions</span>
+    
+    
+</pre></div>
+</div>
+</div>
+</div>
+<p>Ta giải quyết vấn đề random subset ở mỗi nhánh bằng việc chỉnh sửa method get_best_split. Thay vì xem xét tất cả các feature ở mỗi phân nhánh , ta chỉ xem một lượng nhất định (ở đây đặt là $sqrt(n))</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#phần đã thêm</span>
+<span class="c1"># Lấy một tập con ngẫu nhiên các đặc trưng để xem xét khi tìm ngưỡng phân chia tốt nhất</span>
+<span class="n">n_features_subset</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">num_features</span><span class="o">**</span><span class="mf">0.5</span><span class="p">)</span> <span class="c1"># Thường dùng sqrt(num_features)</span>
+<span class="n">feature_subset_indices</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="n">num_features</span><span class="p">),</span> <span class="n">n_features_subset</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">feature_index</span> <span class="ow">in</span> <span class="n">feature_subset_indices</span><span class="p">:</span>
+    <span class="n">feature_values</span> <span class="o">=</span> <span class="nb">set</span><span class="p">([</span><span class="n">row</span><span class="p">[</span><span class="n">feature_index</span><span class="p">]</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">dataset</span><span class="p">])</span>\
+<span class="c1">#</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
+<span class="ne">NameError</span><span class="g g-Whitespace">                                 </span>Traceback (most recent call last)
+<span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">13</span><span class="p">],</span> <span class="n">line</span> <span class="mi">3</span>
+<span class="g g-Whitespace">      </span><span class="mi">1</span> <span class="c1">#phần đã thêm</span>
+<span class="g g-Whitespace">      </span><span class="mi">2</span> <span class="c1"># Lấy một tập con ngẫu nhiên các đặc trưng để xem xét khi tìm ngưỡng phân chia tốt nhất</span>
+<span class="ne">----&gt; </span><span class="mi">3</span> <span class="n">n_features_subset</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">num_features</span><span class="o">**</span><span class="mf">0.5</span><span class="p">)</span> <span class="c1"># Thường dùng sqrt(num_features)</span>
+<span class="g g-Whitespace">      </span><span class="mi">4</span> <span class="n">feature_subset_indices</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="n">num_features</span><span class="p">),</span> <span class="n">n_features_subset</span><span class="p">)</span>
+<span class="g g-Whitespace">      </span><span class="mi">6</span> <span class="k">for</span> <span class="n">feature_index</span> <span class="ow">in</span> <span class="n">feature_subset_indices</span><span class="p">:</span>
+
+<span class="ne">NameError</span>: name &#39;num_features&#39; is not defined
+</pre></div>
+</div>
+</div>
+</div>
+<p>Tiếp đến với vấn đề bootstraping ta có thể def một hàm đơn giản: ( ở đây giả định bạn làm việc với dữ liệu dạng bảng )</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">random_forest_bootstrap</span><span class="p">(</span><span class="n">datasets</span><span class="p">):</span>
+    <span class="c1"># bootstrap sampling: Lấy mẫu với hoàn lại</span>
+    <span class="n">n_samples</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">datasets</span><span class="p">)</span>
+    <span class="n">bootstrap_indices</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">choice</span><span class="p">(</span><span class="n">n_samples</span><span class="p">,</span> <span class="n">n_samples</span><span class="p">,</span> <span class="n">replace</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">bootstrap_samples</span> <span class="o">=</span> <span class="n">datasets</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">bootstrap_indices</span><span class="p">]</span>
+    <span class="k">return</span> <span class="n">bootstrap_samples</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Method huấn luyện sẽ được tái sử dụng class đã sửa lại</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">random_forest_fit</span><span class="p">(</span><span class="n">datasets</span><span class="p">,</span> <span class="n">n_trees</span><span class="p">,</span> <span class="n">min_samples_split</span><span class="p">,</span> <span class="n">max_depth</span><span class="p">):</span>
+    <span class="n">trees</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n_trees</span><span class="p">):</span>
+        <span class="n">tree</span> <span class="o">=</span> <span class="n">DecisionTreeClassifier_rf</span><span class="p">(</span><span class="n">min_samples_split</span><span class="o">=</span><span class="n">min_samples_split</span><span class="p">,</span> <span class="n">max_depth</span><span class="o">=</span><span class="n">max_depth</span><span class="p">)</span>
+        <span class="n">bootstrap_sample</span> <span class="o">=</span> <span class="n">random_forest_bootstrap</span><span class="p">(</span><span class="n">datasets</span><span class="p">)</span>
+        <span class="n">X</span> <span class="o">=</span> <span class="n">bootstrap_sample</span><span class="o">.</span><span class="n">iloc</span><span class="p">[:,:</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">values</span>
+        <span class="n">Y</span> <span class="o">=</span> <span class="n">bootstrap_sample</span><span class="o">.</span><span class="n">iloc</span><span class="p">[:,</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="o">.</span><span class="n">reshape</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+        <span class="n">tree</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">X</span><span class="p">,</span> <span class="n">Y</span><span class="p">)</span>
+        <span class="n">trees</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">tree</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">trees</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Cuối cùng đưa ra dự đoán ở biểu quyết đa số.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">random_forest_votes</span><span class="p">(</span><span class="n">trees</span><span class="p">,</span> <span class="n">X</span><span class="p">):</span>
+    <span class="n">tree_predictions</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">tree</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="n">X</span><span class="p">)</span> <span class="k">for</span> <span class="n">tree</span> <span class="ow">in</span> <span class="n">trees</span><span class="p">])</span>
+    <span class="c1"># Biểu quyết đa số</span>
+    <span class="n">majority_votes</span> <span class="o">=</span> <span class="p">[</span><span class="n">Counter</span><span class="p">(</span><span class="n">tree_predictions</span><span class="p">[:,</span><span class="n">i</span><span class="p">])</span><span class="o">.</span><span class="n">most_common</span><span class="p">(</span><span class="mi">1</span><span class="p">)[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">X</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">])]</span>
+    <span class="k">return</span> <span class="n">majority_votes</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">random_forest_predict</span><span class="p">(</span><span class="n">trees</span><span class="p">,</span> <span class="n">X</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">random_forest_votes</span><span class="p">(</span><span class="n">trees</span><span class="p">,</span> <span class="n">X</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Trên đây là các định nghĩa một cách trực quan.
+Bạn nhìn ra ngoài cửa sổ, đã 6h tối. Bạn thở phào vì các khối lệnh chính đã xong, có lẽ ngày mai bạn sẽ làm nó nhỏ gọn hơn với OOP và 1 class riêng cho random forest</p>
+</section>
+</div>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toctree-l1 toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#document-RandomForest_scratch">Cây phân loại</a></li>
+<li class="toctree-l1 toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="intro.html#random-forest">Random Forest</a></li>
+</ul>
+
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Duc LT
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2023.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
